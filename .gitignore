@@ -1,0 +1,23 @@
+Folder Virtual Environment
+Mengabaikan folder environment Python
+env/
+venv/
+*.venv
+
+Folder pengaturan editor
+Mengabaikan folder pengaturan VS Code dan editor lainnya
+.vscode/
+.idea/
+
+File cache Python
+Mengabaikan folder cache yang dibuat otomatis oleh Python
+pycache/
+*.pyc
+
+File cache Jupyter Notebook
+Mengabaikan folder checkpoint yang dibuat otomatis oleh Jupyter
+.ipynb_checkpoints/
+
+File sistem operasi
+Mengabaikan file sistem seperti .DS_Store (Mac)
+.DS_Store
